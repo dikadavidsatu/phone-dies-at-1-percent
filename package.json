@@ -1,0 +1,1 @@
+{"description":"A program whose whole job is to produce one funny line about the moment a phone dies at 1% battery.","engines":{"node":">=22.18"},"license":"MIT","name":"phone-dies-at-1-percent","type":"module","version":"1.0.0"}
