@@ -7,6 +7,11 @@
 // accidentally says something true) — then checked against the
 // competition gate (UTF-8, 1–140 characters, one line, not blank)
 // before it is written to /output/entry.txt.
+//
+// Revision note: the three parts are joined with single spaces and the
+// gate counts Unicode code points, so the em-dash and apostrophes in the
+// line count as one character each; the output line is unchanged by this
+// revision — only the comments above were clarified.
 
 import { mkdirSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
